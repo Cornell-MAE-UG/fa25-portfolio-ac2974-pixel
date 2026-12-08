@@ -3,7 +3,7 @@ layout: project
 title: Fluid-Mechanical Dissection
 description: Class project
 technologies: []
-image: /assets/images/
+image: /assets/images/wacker.png
 ---
 
 FMD Video Link:
